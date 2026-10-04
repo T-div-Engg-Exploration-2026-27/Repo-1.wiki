@@ -1,9 +1,5 @@
-# **_PROBLEM DEFINITION_**
-***
 
-
-***
-## _NEED STATEMENTS_
+##  **_NEED STATEMENTS_**
 ***
 1.What is the main purpose of the machine?
 
@@ -104,10 +100,11 @@ A. It should have limited battery capacity.
 20.How the machine detects grass?
 
 A. The machine detects grass using color sensor.
+
 ***
 
-
-#### _Problem definition_
+**_Problem definition_**
+ 
 Grass cutting is a time consuming and physically demanding task when done manually. It requires continuous human effort and may result in uneven cutting. Therefore, there is a need to develop an automated plant grass cutter that can move independently over the grass area and cut grass uniformly with minimum human intervention. The system should be simple, efficient and safe to operate while reducing the time and effort required for grass cutting.
 
 ***
