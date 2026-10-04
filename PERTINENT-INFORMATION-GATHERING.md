@@ -1,8 +1,8 @@
-PERTINENT INFORMATION GATHERING
+# _PERTINENT INFORMATION GATHERING_
 
-TOPIC: AUTOMATED GRASS CUTTING 
+## TOPIC: AUTOMATED GRASS CUTTING 
 
- Introduction
+##  Introduction
 
 Maintaining a lawn or garden requires regular grass cutting, which can be time-consuming and physically demanding when done manually. To overcome this problem, an Automatic Grass Cutting Machine can be developed to perform grass-cutting operations with less human involvement.
 
