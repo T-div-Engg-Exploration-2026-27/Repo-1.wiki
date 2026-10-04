@@ -96,12 +96,50 @@ A.  It is safer to use.
 A. It is collected using a grass collection box.
 ***
 
-19.How the machine is charged?
+19.What about the battery capacity?
 
-A. Using a charger or adapter.
+A. It should have limited battery capacity.
 ***
 
 20.How the machine detects grass?
 
 A. The machine detects grass using color sensor.
+***
+
+
+## Problem definition:
+
+Grass cutting is a time consuming and physically demanding task when done manually. It requires continuous human effort and may result in uneven cutting. Therefore, there is a need to develop an automated plant grass cutter that can move independently over the grass area and cut grass uniformly with minimum human intervention. The system should be simple, efficient and safe to operate while reducing the time and effort required for grass cutting.
+
+***
+
+Objectives:
+* To cut grass automatically around plants and small garden beds.
+* To reduce human efforts required for cutting grass.
+* To design a portable and lightweight machine.
+* To make the machine user-friendly and simple to control.
+* To make grass cutting safer and more convenient.
+
+
+***
+
+Functions:
+* The machine moves around with wheels.
+* Detects obstacles using sensors.
+* Cuts grass uniformly.
+* Adjusts the grass cutting height.
+* Uses a controller for automatic operation.
+
+
+***
+
+Constraints:
+* The budget should be around 8000.
+* The machine should have 1 year warranty.
+* The machine should be compact in size.
+* It should require wheels to move.
+* The machine should not be too noisy during operation.
+
+
+
 ***
