@@ -10,12 +10,3 @@
 | 8 | Blade maintenance | Easy removal |
 | 9 | Obstacle detection | Sensor should detect obstacles and avoid collision |
 | 10 | Movement | Smooth movement on the grass |
-| 11 |  |  |
-| 12 |  |  |
-| 13 |  |  |
-| 14 |  |  |
-| 15 |  |  |
-| 16 |  |  |
-| 17 |  |  |
-| 18 |  |  |
-| 19 |  |  |
