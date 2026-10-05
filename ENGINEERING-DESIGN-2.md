@@ -1,3 +1,5 @@
+# CONCEPT DESIGN
+
 | No. | Functions from User Perspective | Functions from Designer Perspective |
 |---:|---|---|
 | 1 | Speed | Adjustable or constant cutting speed |
@@ -10,6 +12,9 @@
 | 8 | Blade maintenance | Easy removal |
 | 9 | Obstacle detection | Sensor should detect obstacles and avoid collision |
 | 10 | Movement | Smooth movement on the grass |
+
+
+
 # CONCEPT DESIGN 1:
 
 1. <img width="866" height="1280" alt="image" src="https://github.com/user-attachments/assets/bc2c30ba-d64c-402d-9399-ee2d6a35f702" />
