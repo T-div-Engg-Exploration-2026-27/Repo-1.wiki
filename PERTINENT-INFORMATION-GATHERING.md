@@ -118,4 +118,33 @@ The solutions available are:
 
 [3] Segway Inc., “Segway Navimow H-Series User Manual and Product Specifications,” Segway-Ninebot Inc., Bedford, NH, USA, Manual V2.1, 2023. [Online]. Available: https://navimow.segway.com
 
-[4] Positec Tool Corporation, “WORX WR150 Landroid L 20V Robotic Lawn Mower Manual,” WORX Tools, Charlotte, NC, USA, Doc. WR150-2021, 2021. [Online]. Available: https://www.worx.com                                                                                                                                                                                     
+[4] Positec Tool Corporation, “WORX WR150 Landroid L 20V Robotic Lawn Mower Manual,” WORX Tools, Charlotte, NC, USA, Doc. WR150-2021, 2021. [Online]. Available: https://www.worx.com    
+
+  ## COMPONENT AND COST ESTIMATION
+
+| Sl. No. | Component | Quantity | Approx. Cost (₹) |
+|---|---|---|---:|
+| 1 | Arduino Uno | 1 | ₹450 |
+| 2 | DC Gear Motor | 2 | ₹500 |
+| 3 | L298N Motor Driver | 1 | ₹150 |
+| 4 | Grass Cutting DC Motor | 1 | ₹300 |
+| 5 | Cutting Blade | 1 | ₹150 |
+| 6 | Ultrasonic Sensor | 2 | ₹200 |
+| 7 | Rechargeable Battery | 1 | ₹600 |
+| 8 | Battery Holder | 1 | ₹100 |
+| 9 | Robot Wheels | 4 | ₹300 |
+| 10 | Chassis / Base Plate | 1 | ₹400 |
+| 11 | Motor Mounts | 2 | ₹100 |
+| 12 | On/Off Switch | 2 | ₹50 |
+| 13 | Jumper Wires | 1 set | ₹100 |
+| 14 | Connecting Wires | 1 set | ₹80 |
+| 15 | Arduino USB Cable | 1 | ₹100 |
+| 16 | LED Indicators | 3 | ₹30 |
+| 17 | Buzzer | 1 | ₹20 |
+| 18 | Nuts, Bolts & Screws | 1 set | ₹100 |
+| 19 | Protective Blade Guard | 1 | ₹150 |
+| 20 | Battery Charging Module | 1 | ₹100 |
+| 21 | Fuse / Safety Fuse | 1 | ₹30 |
+| 22 | Breadboard / PCB | 1 | ₹100 |
+| 23 | Cable Ties | 1 pack | ₹50 |
+| 24 | Miscellaneous Materials | — | ₹200 |                                                                                                                                                                                
