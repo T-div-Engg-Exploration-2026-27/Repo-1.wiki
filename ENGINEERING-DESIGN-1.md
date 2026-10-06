@@ -103,7 +103,7 @@ A. The machine detects grass using color sensor.(FUNCTION)
 
 ***
 
-**_Problem definition_**
+# _PROBLEM DEFINITION_
  
 Grass cutting is a time consuming and physically demanding task when done manually. It requires continuous human effort and may result in uneven cutting. Therefore, there is a need to develop an automated plant grass cutter that can move independently over the grass area and cut grass uniformly with minimum human intervention. The system should be simple, efficient and safe to operate while reducing the time and effort required for grass cutting.
 
