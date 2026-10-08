@@ -13,6 +13,16 @@
 | 9 | Obstacle detection | Sensor should detect obstacles and avoid collision |
 | 10 | Movement | Smooth movement on the grass |
 
+<img width="1920" height="1140" alt="2026-10-08 (1)" src="https://github.com/user-attachments/assets/f8b737a9-ab48-4b96-90e6-235864789e29" />
+
+
+
+
+
+
+
+
+
 
 
 
