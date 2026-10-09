@@ -1,3 +1,3 @@
 # **FUNCTIONAL CLUSTERING**
 
-<img width="1536" height="1024" alt="WhatsApp Image 2026-10-09 at 1 44 45 PM" src="https://github.com/user-attachments/assets/34783906-635d-419d-b7e9-bce18fc30647" />
+<img width="1280" height="853" alt="WhatsApp Image 2026-10-09 at 3 08 05 PM" src="https://github.com/user-attachments/assets/725ee1f7-272e-437c-85de-493ac5671060" />
