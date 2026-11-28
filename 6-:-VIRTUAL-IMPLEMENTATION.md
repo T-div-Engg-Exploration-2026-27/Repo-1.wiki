@@ -22,7 +22,8 @@
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/30d5b7c8-68da-4cf8-aa79-e53fa963cc50" />
 
  # CIRCUIT DIAGRAM
-<img width="1920" height="1200" alt="Screenshot 2026-11-18 150022" src="https://github.com/user-attachments/assets/efcdedd0-d211-43d5-807f-0a657acd3fc1" />
+<img width="1920" height="1200" alt="Screenshot 2026-11-28 213747" src="https://github.com/user-attachments/assets/03082c97-ad8b-475c-945a-efc32c1670d4" />
+
 
  # FLOW CHART
 <img width="1920" height="1200" alt="Screenshot 2026-11-16 134707" src="https://github.com/user-attachments/assets/1b3816e4-da21-40da-b466-d5a23f290aee" />
